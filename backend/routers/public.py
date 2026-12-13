@@ -84,8 +84,8 @@ def benchmark_search(query: str = Query(..., description="Free-text query to sea
     return results
 
 
-@router.get("/benchmark_search_BM25")
-def benchmark_search_BM25(
+@router.get("/benchmark_search_hybrid")
+def benchmark_search_hybrid(
     query: str = Query(..., description="Free-text query to search for similar articles"),
     db: Session = Depends(get_local_db),
     k: int = 100,

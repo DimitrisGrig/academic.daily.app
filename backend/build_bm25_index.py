@@ -1,5 +1,5 @@
 """
-Build the BM25 index used by /public/benchmark_search_BM25.
+Build the BM25 index used by /public/benchmark_search_hybrid.
 
 Indexes title + ". " + abstract of every row in `articles` (no embeddings are
 touched). Re-run whenever new articles should become searchable; running
