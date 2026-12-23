@@ -22,13 +22,10 @@ to *your* research interests using AI-powered semantic search.
 [![Status](https://img.shields.io/badge/📡_Status-status.daily--academic.com-brightgreen)](https://status.daily-academic.com)
 [![Issues](https://img.shields.io/github/issues/DimitrisGrig/academic.daily.app)](https://github.com/DimitrisGrig/academic.daily.app/issues)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#-contributing)
-<!-- DONATE-HIDDEN (peer review) [![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?logo=paypal&logoColor=white)](https://paypal.me/dailyacademic) -->
 
 [**Try it →**](https://app.daily-academic.com) &nbsp;·&nbsp;
 [Report a bug](https://github.com/DimitrisGrig/academic.daily.app/issues/new?template=bug_report.md) &nbsp;·&nbsp;
 [Request a feature](https://github.com/DimitrisGrig/academic.daily.app/issues/new?template=feature_request.md)
-<!-- DONATE-HIDDEN (peer review) &nbsp;·&nbsp;
-[Support the project 💜](#-support-the-project) -->
 
 </div>
 
@@ -46,7 +43,6 @@ to *your* research interests using AI-powered semantic search.
 - [Deployment](#-deployment)
 - [Bug reports & feature requests](#-bug-reports--feature-requests)
 - [Contributing](#-contributing)
-- [Support the project](#-support-the-project)
 - [Security](#-security)
 - [Contact](#-contact)
 - [Citation](#-citation)
@@ -284,24 +280,6 @@ Contributions are welcome!
 
 For larger changes, please open a [feature request](https://github.com/DimitrisGrig/academic.daily.app/issues/new?template=feature_request.md)
 first so we can discuss the approach.
-
-<!-- DONATE-HIDDEN (peer review)
-## 💜 Support the project
-
-Daily Academic is free to use and open source. Running it isn't free, though — servers, the AI models
-behind the recommendations, the database and email delivery all cost money every month.
-
-If Daily Academic saves you time keeping up with the literature, please consider supporting it:
-
-<p align="center">
-  <a href="https://paypal.me/dailyacademic">
-    <img src="https://img.shields.io/badge/Donate_with-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate with PayPal" />
-  </a>
-</p>
-
-Every contribution, however small, helps keep the platform running and growing. Not able to donate?
-Starring the repo ⭐, sharing it with colleagues, and [reporting bugs](https://github.com/DimitrisGrig/academic.daily.app/issues/new?template=bug_report.md) help just as much. Thank you! 🙏
--->
 
 ## 🔒 Security
 
